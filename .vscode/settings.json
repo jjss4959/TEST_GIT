@@ -1,5 +1,15 @@
 {
     "cmake.cmakePath": "cube-cmake",
+    // --- 자동완성 및 AI 추천 비활성화 설정 ---
+    "github.copilot.inlineSuggest.enable": false,
+    "github.copilot.enable": false,
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.inlineSuggest.enabled": false,
     "cmake.configureArgs": [
         "-DCMAKE_COMMAND=cube-cmake"
     ],

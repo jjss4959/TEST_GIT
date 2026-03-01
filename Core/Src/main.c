@@ -106,6 +106,10 @@ int main(void)
   while (1)
   {
     LL_GPIO_SetPinMode(GPIOD, LL_GPIO_PIN_5, LL_GPIO_MODE_OUTPUT);
+    LL_GPIO_TogglePin(GPIOD, LL_GPIO_PIN_5);
+    LL_GPIO_TogglePin(GPIOD, LL_GPIO_PIN_5);
+
+    
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
