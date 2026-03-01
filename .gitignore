@@ -1,0 +1,13 @@
+# STM32 빌드 결과물
+Debug/
+Release/
+build/
+*.elf
+*.bin
+*.map
+*.hex
+*.list
+
+# OS 임시 파일
+.DS_Store
+Thumbs.db
